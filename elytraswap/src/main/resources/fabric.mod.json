@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "elytraswap",
+  "version": "1.2.0",
+  "name": "Elytra Swap",
+  "description": "Press G to swap between your elytra and chestplate.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.elytraswap.ElytraSwapClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
